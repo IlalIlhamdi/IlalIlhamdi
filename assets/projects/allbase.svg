@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="282" viewBox="0 0 430 282" fill="none" role="img" aria-label="allbase - Personal portfolio, projects, and web tools hub">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="430" y2="282" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111723"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="artBg" x1="12" y1="12" x2="418" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111a2d"/>
+      <stop offset="60%" stop-color="#151b33"/>
+      <stop offset="100%" stop-color="#1c1934"/>
+    </linearGradient>
+    <radialGradient id="artGlow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="artClip">
+      <rect x="12" y="12" width="406" height="124" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="428" height="280" rx="14" fill="url(#cardBg)" stroke="#212c3f" stroke-width="1.2"/>
+
+  <!-- Artwork Panel -->
+  <g clip-path="url(#artClip)">
+    <rect x="12" y="12" width="406" height="124" fill="url(#artBg)"/>
+    <rect x="12" y="12" width="406" height="124" fill="url(#artGlow)"/>
+    <!-- Subtle stars & moon -->
+    <g fill="#cbd5e1" opacity="0.45">
+      <rect x="148" y="24" width="2" height="2"/><rect x="296" y="28" width="2" height="2"/>
+      <rect x="336" y="42" width="2" height="2"/><rect x="74" y="64" width="2" height="2"/>
+    </g>
+    <path d="M 386 24 A 11 11 0 1 0 394 40 A 8.5 8.5 0 1 1 386 24 Z" fill="#d8cef0" opacity="0.8"/>
+    <!-- Horizon base -->
+    <path d="M 12 136 L 12 122 L 54 122 L 54 114 L 88 114 L 88 124 L 344 124 L 344 114 L 382 114 L 382 122 L 418 122 L 418 136 Z" fill="#0c101b" opacity="0.9"/>
+
+    <!-- Bespoke Illustration: Modular Web Hub / Browser Window -->
+    <g transform="translate(135, 32)">
+      <rect x="0" y="0" width="160" height="86" rx="8" fill="#0d1320" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="0" y="0" width="160" height="18" rx="8" fill="#162238"/>
+      <rect x="0" y="10" width="160" height="8" fill="#162238"/>
+      <circle cx="12" cy="9" r="2.3" fill="#f87171" opacity="0.8"/>
+      <circle cx="21" cy="9" r="2.3" fill="#fbbf24" opacity="0.8"/>
+      <circle cx="30" cy="9" r="2.3" fill="#34d399" opacity="0.8"/>
+      <rect x="46" y="6" width="68" height="6" rx="3" fill="#0d1117" stroke="#2c3e5a" stroke-width="0.7"/>
+      <!-- Dashboard tiles -->
+      <rect x="12" y="27" width="62" height="48" rx="5" fill="#15243b" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="20" y="36" width="26" height="4" rx="2" fill="#38BDF8"/>
+      <rect x="20" y="45" width="42" height="3" rx="1.5" fill="#64748b"/>
+      <rect x="20" y="52" width="34" height="3" rx="1.5" fill="#475569"/>
+      <rect x="20" y="61" width="22" height="7" rx="3.5" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-width="0.8"/>
+      <!-- Tool Grid tiles -->
+      <rect x="82" y="27" width="30" height="21" rx="4" fill="#182038" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="0.9"/>
+      <circle cx="97" cy="37.5" r="4" fill="#a78bfa" opacity="0.85"/>
+      <rect x="118" y="27" width="30" height="21" rx="4" fill="#162238" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.9"/>
+      <path d="M 127 37.5 L 131 33.5 M 127 37.5 L 131 41.5 M 139 37.5 L 135 33.5 M 139 37.5 L 135 41.5" stroke="#38BDF8" stroke-width="1.3" stroke-linecap="round"/>
+      <rect x="82" y="54" width="66" height="21" rx="4" fill="#141e33" stroke="#2d405e" stroke-width="0.9"/>
+      <rect x="90" y="61" width="28" height="3" rx="1.5" fill="#38BDF8" opacity="0.8"/>
+      <rect x="90" y="67" width="46" height="2.5" rx="1.25" fill="#64748b"/>
+    </g>
+
+    <!-- Project Index Pill -->
+    <rect x="22" y="22" width="90" height="20" rx="5" fill="#0d1117" fill-opacity="0.88" stroke="#283952" stroke-width="1"/>
+    <text x="67" y="35.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" fill="#7dd3fc" letter-spacing="0.8">PROJECT / 01</text>
+  </g>
+  <rect x="12" y="12" width="406" height="124" rx="10" stroke="#233148" stroke-width="1"/>
+
+  <!-- Card Body -->
+  <text x="20" y="164" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#f0f6fc">allbase</text>
+  <text x="20" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#38BDF8" letter-spacing="1.1">TYPESCRIPT · PORTFOLIO &amp; WEB HUB</text>
+  <text x="20" y="204" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.2" fill="#94a3b8">Personal portfolio, projects, and web tools hub.</text>
+
+  <!-- Tech Tag Pills -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#cbd5e1">
+    <rect x="20" y="218" width="76" height="20" rx="5" fill="#161f30" stroke="#26354d" stroke-width="0.9"/>
+    <text x="58" y="231" text-anchor="middle">TYPESCRIPT</text>
+    <rect x="102" y="218" width="70" height="20" rx="5" fill="#161f30" stroke="#26354d" stroke-width="0.9"/>
+    <text x="137" y="231" text-anchor="middle">PORTFOLIO</text>
+    <rect x="178" y="218" width="70" height="20" rx="5" fill="#161f30" stroke="#26354d" stroke-width="0.9"/>
+    <text x="213" y="231" text-anchor="middle">WEB TOOLS</text>
+  </g>
+
+  <!-- CTA Footer -->
+  <rect x="20" y="248" width="128" height="23" rx="6" fill="#38BDF8"/>
+  <text x="84" y="263" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11" font-weight="700" fill="#0b1120">View repository ↗</text>
+
+  <rect x="358" y="248" width="23" height="23" rx="6" fill="#141c2c" stroke="#25344c" stroke-width="0.9"/>
+  <text x="369.5" y="263" text-anchor="middle" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" fill="#94a3b8">&lt;/&gt;</text>
+  <rect x="387" y="248" width="23" height="23" rx="6" fill="#141c2c" stroke="#25344c" stroke-width="0.9"/>
+  <text x="398.5" y="263" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#7dd3fc">↗</text>
+</svg>

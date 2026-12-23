@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" fill="none" role="img" aria-label="Ilal Ilhamdi - TRJT Student, Networking, Web Dev and Automation">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="52%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#18162c"/>
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="22%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="84%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#9d86c9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#695875" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="880" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#2b384e" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#8b7cb8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="skylineGrad" x1="0" y1="168" x2="0" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2238" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0b0f17" stop-opacity="0.98"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="234" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base nocturnal background -->
+    <rect x="0" y="0" width="880" height="236" fill="url(#bgGrad)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#cyanGlow)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#violetGlow)"/>
+
+    <!-- Subtle engineering dot grid -->
+    <g fill="#38BDF8" opacity="0.08">
+      <circle cx="48" cy="36" r="1"/><circle cx="88" cy="36" r="1"/><circle cx="128" cy="36" r="1"/><circle cx="168" cy="36" r="1"/>
+      <circle cx="712" cy="36" r="1"/><circle cx="752" cy="36" r="1"/><circle cx="792" cy="36" r="1"/><circle cx="832" cy="36" r="1"/>
+      <circle cx="48" cy="76" r="1"/><circle cx="88" cy="76" r="1"/><circle cx="128" cy="76" r="1"/>
+      <circle cx="752" cy="76" r="1"/><circle cx="792" cy="76" r="1"/><circle cx="832" cy="76" r="1"/>
+      <circle cx="48" cy="116" r="1"/><circle cx="88" cy="116" r="1"/>
+      <circle cx="792" cy="116" r="1"/><circle cx="832" cy="116" r="1"/>
+    </g>
+
+    <!-- Pixel-style stars (subtle nod to pixel avatar) -->
+    <g fill="#cbd5e1">
+      <rect x="56" y="24" width="2" height="2" opacity="0.5"/>
+      <rect x="142" y="48" width="2" height="2" opacity="0.35"/>
+      <rect x="208" y="22" width="2" height="2" opacity="0.4"/>
+      <rect x="658" y="26" width="2" height="2" opacity="0.45"/>
+      <rect x="708" y="54" width="2" height="2" opacity="0.3"/>
+      <rect x="838" y="88" width="2" height="2" opacity="0.5"/>
+      <rect x="108" y="96" width="2" height="2" opacity="0.35"/>
+    </g>
+    <g fill="#38BDF8">
+      <rect x="92" y="42" width="2.5" height="2.5" opacity="0.7"/>
+      <rect x="742" y="34" width="2.5" height="2.5" opacity="0.65"/>
+      <rect x="184" y="64" width="2" height="2" opacity="0.45"/>
+      <rect x="692" y="78" width="2" height="2" opacity="0.4"/>
+    </g>
+
+    <!-- Crescent moon (top-right, harmonizing with purple-slate pixel avatar) -->
+    <g transform="translate(796, 44)">
+      <circle cx="0" cy="0" r="24" fill="#a78bfa" opacity="0.09"/>
+      <path d="M 4 -15 A 15 15 0 1 0 15 6 A 12 12 0 1 1 4 -15 Z" fill="#dcd3f0" opacity="0.88"/>
+    </g>
+
+    <!-- Subtle RF / Fiber Signal Waves along lower horizon -->
+    <path d="M 0 198 Q 110 176 220 196 T 440 194 T 660 196 T 880 186" stroke="url(#waveGrad)" stroke-width="1.3" fill="none"/>
+    <path d="M 0 208 Q 140 190 280 208 T 560 204 T 880 200" stroke="#a78bfa" stroke-opacity="0.14" stroke-width="1" fill="none"/>
+
+    <!-- Minimal Telecom / RF Tower silhouettes on far edges -->
+    <!-- Left BTS Tower -->
+    <g stroke="#293852" stroke-width="1.4" opacity="0.85">
+      <line x1="56" y1="236" x2="66" y2="144"/>
+      <line x1="76" y1="236" x2="66" y2="144"/>
+      <line x1="59" y1="208" x2="73" y2="208"/>
+      <line x1="61" y1="184" x2="71" y2="184"/>
+      <line x1="63" y1="164" x2="69" y2="164"/>
+      <line x1="66" y1="144" x2="66" y2="132" stroke="#38BDF8" stroke-opacity="0.7"/>
+    </g>
+    <circle cx="66" cy="131" r="2.2" fill="#38BDF8"/>
+    <path d="M 56 125 A 12 12 0 0 0 56 137" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" fill="none"/>
+    <path d="M 76 125 A 12 12 0 0 1 76 137" stroke="#38BDF8" stroke-width="1.2" stroke-opacity="0.55" fill="none"/>
+    <path d="M 49 120 A 19 19 0 0 0 49 142" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.28" fill="none"/>
+    <path d="M 83 120 A 19 19 0 0 1 83 142" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.28" fill="none"/>
+
+    <!-- Right BTS Tower -->
+    <g stroke="#2d294a" stroke-width="1.4" opacity="0.85">
+      <line x1="806" y1="236" x2="816" y2="152"/>
+      <line x1="826" y1="236" x2="816" y2="152"/>
+      <line x1="809" y1="210" x2="823" y2="210"/>
+      <line x1="811" y1="188" x2="821" y2="188"/>
+      <line x1="813" y1="170" x2="819" y2="170"/>
+      <line x1="816" y1="152" x2="816" y2="141" stroke="#a78bfa" stroke-opacity="0.75"/>
+    </g>
+    <circle cx="816" cy="140" r="2" fill="#a78bfa"/>
+    <path d="M 807 134 A 11 11 0 0 0 807 146" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.5" fill="none"/>
+    <path d="M 825 134 A 11 11 0 0 1 825 146" stroke="#a78bfa" stroke-width="1.1" stroke-opacity="0.5" fill="none"/>
+
+    <!-- Dark city/campus skyline horizon -->
+    <path d="M 0 236 L 0 218 L 28 218 L 28 206 L 44 206 L 44 222 L 94 222 L 94 212 L 122 212 L 122 224 L 180 224 L 180 216 L 204 216 L 204 226 L 682 226 L 682 216 L 708 216 L 708 224 L 758 224 L 758 210 L 786 210 L 786 222 L 842 222 L 842 208 L 864 208 L 864 218 L 880 218 L 880 236 Z" fill="url(#skylineGrad)"/>
+
+    <!-- Tiny lit skyline windows -->
+    <g fill="#38BDF8" opacity="0.35">
+      <rect x="33" y="211" width="2" height="2"/><rect x="38" y="211" width="2" height="2"/>
+      <rect x="102" y="216" width="2" height="2"/><rect x="112" y="216" width="2" height="2"/>
+      <rect x="765" y="215" width="2" height="2"/><rect x="774" y="215" width="2" height="2"/>
+      <rect x="850" y="213" width="2" height="2"/>
+    </g>
+
+    <!-- Terminal prompt -->
+    <text x="440" y="42" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94a3b8" letter-spacing="0.6">
+      <tspan fill="#38BDF8">&gt;</tspan> ssh ilal@trjt-lhokseumawe <tspan fill="#38BDF8" opacity="0.85">_</tspan>
+    </text>
+
+    <!-- Hero Title Lockup -->
+    <rect x="278" y="59" width="3.5" height="31" rx="1.75" fill="#38BDF8"/>
+    <text x="448" y="85" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="33" font-weight="800" letter-spacing="4">
+      <tspan fill="#f0f6fc">ILAL </tspan><tspan fill="#38BDF8">ILHAMDI</tspan>
+    </text>
+
+    <!-- Subtitle with flanking hairlines -->
+    <line x1="172" y1="108" x2="234" y2="108" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="440" y="112" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.8" fill="#cbd5e1" letter-spacing="2.2">
+      TRJT STUDENT · LHOKSEUMAWE, ACEH
+    </text>
+    <line x1="646" y1="108" x2="708" y2="108" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+
+    <!-- Row 1: Focus & Interests Pills (5 balanced pills, x=75..805) -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d2dce8">
+      <rect x="75" y="132" width="154" height="27" rx="7" fill="#131c2e" fill-opacity="0.92" stroke="#263854" stroke-width="1"/>
+      <circle cx="91" cy="145.5" r="2.6" fill="#38BDF8"/>
+      <text x="157" y="149.5" text-anchor="middle">Computer Networking</text>
+
+      <rect x="239" y="132" width="140" height="27" rx="7" fill="#131c2e" fill-opacity="0.92" stroke="#263854" stroke-width="1"/>
+      <circle cx="255" cy="145.5" r="2.6" fill="#38BDF8"/>
+      <text x="314" y="149.5" text-anchor="middle">MikroTik RouterOS</text>
+
+      <rect x="389" y="132" width="134" height="27" rx="7" fill="#131c2e" fill-opacity="0.92" stroke="#263854" stroke-width="1"/>
+      <circle cx="405" cy="145.5" r="2.6" fill="#38BDF8"/>
+      <text x="461" y="149.5" text-anchor="middle">RF / LTE Planning</text>
+
+      <rect x="533" y="132" width="134" height="27" rx="7" fill="#131c2e" fill-opacity="0.92" stroke="#263854" stroke-width="1"/>
+      <circle cx="549" cy="145.5" r="2.6" fill="#a78bfa"/>
+      <text x="605" y="149.5" text-anchor="middle">Web Development</text>
+
+      <rect x="677" y="132" width="128" height="27" rx="7" fill="#131c2e" fill-opacity="0.92" stroke="#263854" stroke-width="1"/>
+      <circle cx="693" cy="145.5" r="2.6" fill="#a78bfa"/>
+      <text x="746" y="149.5" text-anchor="middle">Automation Bots</text>
+    </g>
+
+    <!-- Row 2: Core Stack Micro-tags (6 balanced tags, x=202..678) -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#9fb0c7">
+      <rect x="202" y="171" width="66" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="235" y="185.5" text-anchor="middle">Python</text>
+
+      <rect x="276" y="171" width="86" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="319" y="185.5" text-anchor="middle">TypeScript</text>
+
+      <rect x="370" y="171" width="86" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="413" y="185.5" text-anchor="middle">JavaScript</text>
+
+      <rect x="464" y="171" width="50" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="489" y="185.5" text-anchor="middle">PHP</text>
+
+      <rect x="522" y="171" width="60" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="552" y="185.5" text-anchor="middle">Linux</text>
+
+      <rect x="590" y="171" width="88" height="22" rx="5" fill="#0d1320" fill-opacity="0.88" stroke="#223047" stroke-width="1"/>
+      <text x="634" y="185.5" text-anchor="middle">Prometheus</text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="878" height="234" rx="14" stroke="url(#borderGrad)" stroke-width="1.2"/>
+</svg>
